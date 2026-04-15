@@ -1,0 +1,404 @@
+{
+    "meta_info": {
+        "trainNo": "12089",
+        "train_name": "Janshatabdi Exp",
+        "route": [
+            "SBC",
+            "YPR",
+            "TK",
+            "TTR",
+            "ASK",
+            "DRU",
+            "RRB",
+            "TKE",
+            "BDVT",
+            "SMET"
+        ],
+        "data_sources": [
+            "etrain_partial",
+            "manual_entry",
+            null
+        ],
+        "last_updated": "2026-04-10",
+        "notes": "merged multi-source inconsistent dataset"
+    },
+    "stations_data": [
+        {
+            "code": "SBC",
+            "delay": {
+                "avg": "2",
+                "min": 0,
+                "max": 12,
+                "trend_15_days": [
+                    5,
+                    12,
+                    0,
+                    3,
+                    "7",
+                    2,
+                    0,
+                    "",
+                    4,
+                    1,
+                    3,
+                    0,
+                    2,
+                    1,
+                    2
+                ],
+                "trend_3_months": [
+                    1,
+                    2,
+                    3,
+                    0,
+                    5,
+                    8,
+                    2,
+                    0,
+                    1,
+                    3,
+                    7,
+                    0,
+                    4,
+                    2,
+                    1,
+                    0,
+                    0,
+                    5,
+                    6,
+                    2,
+                    1,
+                    null,
+                    3,
+                    4,
+                    8,
+                    10,
+                    12,
+                    3,
+                    1,
+                    2
+                ]
+            },
+            "stats": {
+                "right_time_pct": "97.78%",
+                "slight_delay_pct": 0,
+                "significant_delay_pct": 0
+            }
+        },
+        {
+            "station_code": "YPR",
+            "delay_data": {
+                "average": 6,
+                "minimum": "1",
+                "maximum": 16,
+                "last_15": [
+                    10,
+                    5,
+                    "8",
+                    14,
+                    6,
+                    null,
+                    7,
+                    3,
+                    9,
+                    11,
+                    5,
+                    "",
+                    6,
+                    8,
+                    4
+                ],
+                "quarter_data": [
+                    5,
+                    7,
+                    3,
+                    4,
+                    6,
+                    8,
+                    12,
+                    5,
+                    3,
+                    2,
+                    1,
+                    9,
+                    11,
+                    6,
+                    4,
+                    3,
+                    5,
+                    7,
+                    10,
+                    12,
+                    14,
+                    16,
+                    8,
+                    6
+                ]
+            },
+            "extra": {
+                "platform": null,
+                "remarks": "clean station"
+            }
+        },
+        {
+            "stn": "TK",
+            "delay_minutes": {
+                "avg": 17,
+                "min": 6,
+                "max": 41,
+                "recent": [
+                    30,
+                    12,
+                    18,
+                    "14",
+                    10,
+                    13,
+                    20,
+                    15,
+                    null,
+                    38,
+                    11,
+                    9,
+                    14,
+                    17,
+                    22
+                ],
+                "history": [
+                    15,
+                    18,
+                    12,
+                    10,
+                    9,
+                    14,
+                    20,
+                    22,
+                    25,
+                    30,
+                    35,
+                    28,
+                    18,
+                    16,
+                    14,
+                    20,
+                    22,
+                    25,
+                    30,
+                    41
+                ]
+            },
+            "noise": "unexpected"
+        },
+        {
+            "station": "TTR",
+            "delayInfo": {
+                "avg_delay": "18",
+                "min_delay": 0,
+                "max_delay": 55,
+                "trend_short": [
+                    28,
+                    15,
+                    30,
+                    20,
+                    5,
+                    10,
+                    14,
+                    "",
+                    22,
+                    50,
+                    12,
+                    10,
+                    14,
+                    18,
+                    25
+                ],
+                "trend_long": [
+                    10,
+                    12,
+                    14,
+                    15,
+                    18,
+                    20,
+                    25,
+                    30,
+                    35,
+                    40,
+                    45,
+                    50,
+                    55
+                ]
+            }
+        },
+        {
+            "station_code": "ASK",
+            "delay": {
+                "avg": 21,
+                "min": 7,
+                "max": 58,
+                "trend": [
+                    35,
+                    10,
+                    30,
+                    18,
+                    25,
+                    12,
+                    null,
+                    28,
+                    22,
+                    55,
+                    10,
+                    15,
+                    18,
+                    30,
+                    20
+                ],
+                "3m": [
+                    20,
+                    22,
+                    25,
+                    30,
+                    35,
+                    40,
+                    45,
+                    50,
+                    58
+                ]
+            },
+            "meta": null
+        },
+        {
+            "station_code": "DRU",
+            "delay": {
+                "avg": "23",
+                "min": 6,
+                "max": 58,
+                "trend": [
+                    40,
+                    12,
+                    32,
+                    18,
+                    28,
+                    "15",
+                    25,
+                    22,
+                    20,
+                    50,
+                    10,
+                    12,
+                    18,
+                    "",
+                    22
+                ]
+            }
+        },
+        {
+            "station_code": "RRB",
+            "delay": {
+                "avg": 28,
+                "min": 7,
+                "max": 60,
+                "trend": [
+                    42,
+                    20,
+                    30,
+                    18,
+                    26,
+                    28,
+                    25,
+                    30,
+                    27,
+                    52,
+                    null,
+                    15,
+                    20,
+                    30,
+                    25
+                ]
+            }
+        },
+        {
+            "station_code": "TKE",
+            "delay": {
+                "avg": 31,
+                "min": 0,
+                "max": 63,
+                "trend": [
+                    50,
+                    30,
+                    25,
+                    0,
+                    30,
+                    28,
+                    35,
+                    32,
+                    30,
+                    55,
+                    15,
+                    18,
+                    "",
+                    30,
+                    28
+                ]
+            }
+        },
+        {
+            "station_code": "BDVT",
+            "delay": {
+                "avg": 33,
+                "min": 3,
+                "max": "64",
+                "trend": [
+                    55,
+                    35,
+                    25,
+                    35,
+                    28,
+                    32,
+                    30,
+                    35,
+                    33,
+                    58,
+                    15,
+                    18,
+                    30,
+                    28,
+                    null
+                ]
+            }
+        },
+        {
+            "station_code": "SMET",
+            "delay": {
+                "avg": -1,
+                "min": "-19",
+                "max": 30,
+                "trend": [
+                    20,
+                    0,
+                    5,
+                    3,
+                    0,
+                    10,
+                    8,
+                    6,
+                    4,
+                    22,
+                    "",
+                    0,
+                    2,
+                    5,
+                    3
+                ]
+            },
+            "status": "destination"
+        }
+    ],
+    "debug": {
+        "missing_values": true,
+        "schema_inconsistent": true,
+        "data_quality": "raw_unprocessed",
+        "ingestion_type": [
+            "manual",
+            "semi-automated"
+        ]
+    }
+}
